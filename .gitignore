@@ -1,0 +1,20 @@
+# Sadece açıkça seçilmiş proje dosyaları. Yeni dosyaları önce gözden geçirin.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SECURITY.md
+!/LICENSE
+!/Kilavuz.txt
+!/Derle-ve-Test-Et.cmd
+!/Kaynak/
+!/Kaynak/Tasima.cs
+!/Kaynak/Test.cs
+!/docs/
+!/docs/TEST.md
+!/docs/ana-ekran.png
+!/.github/
+!/.github/workflows/
+!/.github/workflows/windows.yml
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/hata.md

@@ -1,0 +1,204 @@
+﻿PDKS TAŞIMA YARDIMCISI     /     3.1
+Sentez Personel Giriş Çıkış V1.1 ve Terminal Bilgi Aktar V2.0
+Bağımsız topluluk aracı   •   Windows 10/11 x64   •   .NET Framework 4.8
+
+Yalnızca gözden geçirilmiş kaynak kodunu paylaşın.
+OZEL-PDKS klasörü gerçek personel verisi, cihaz bilgisi, kurulu programlar
+ve özel ayarlar içerebilir. Yedek şifrelenmez. Kurumunuza ait şifreli bir
+disk kullanın. E-posta, WhatsApp veya herkese açık bağlantıyla göndermeyin.
+
+HIZLI BAŞLANGIÇ
+
+1   Kaynak arşivini temiz bir klasöre çıkarın. Derle-ve-Test-Et.cmd
+    dosyasını çalıştırın. 34 kontrolün başarıyla bittiğini doğrulayın.
+    İki bilgisayarda da build klasöründeki PDKS-Tasima.exe ile Kilavuz.txt
+    dosyalarını aynı yerel klasörde tutun. EXE’yi normal kullanıcı olarak açın.
+    PowerShell, internet ve çalıştırma ilkesi değişikliği gerekmez.
+
+2   Eski bilgisayarda “Yedek al”ı seçin. Güncel Sentez kurulumunu seçip
+    kaydı doğrulayın. Hedef olarak şifreli USB bellekte bir klasör seçin.
+    Ekranda gösterilen 12 haneli kodu yedekten ayrı saklayın.
+
+3   Yeni bilgisayarda “Yedeği doğrula” ile OZEL-PDKS-... içindeki
+    Tasima.snt dosyasını açın. Kodu eski bilgisayarda not ettiğiniz kodla
+    karşılaştırın. Eşleşmiyorsa durun.
+
+4   “Yeni PC’ye kur”u seçin. Aynı Tasima.snt dosyasını gösterip eski
+    bilgisayarda aldığınız kodu girin. Yönetici onayını sadece kurulum
+    istediğinde verin. Ekrandaki bileşen listesini inceleyin.
+
+5   “Kurulumu denetle” ile yeni yolları ve kayıtları inceleyin.
+    Sentez’i masaüstündeki yeni kısayoldan açıp aşağıdaki kontrolleri yapın.
+    Eski sistemi ve doğrulanmış yedeği sonuçlar kesinleşene kadar saklayın.
+
+
+01    KAYNAĞI DOĞRU SEÇİN
+
+• Sentez’i günlük kullanan Windows hesabıyla çalışın. Başka hesapların
+  VirtualStore dizinleri taranmaz. Birden çok kullanıcı varsa her profili
+  ayrı değerlendirin. Yedekleri birbiriyle birleştirmeyin.
+• Yedeği almadan önce son hareketi, personel sayısını ve kapanmış bir
+  ayın puantajını not edin. Aktarımın bitmesini bekleyin. Sentez, Terminal
+  Bilgi Aktar ve Access’i tüm oturumlarda kapatın. Mümkünse diskinizin
+  ayrı bir tam yedeğini de koruyun.
+• Araç aşağıdaki kurulumları arar.
+
+  %ProgramFiles(x86)%\Sentez Güvenlik\PGirisCikis
+  %LOCALAPPDATA%\Sentez-Deneme-*
+  %LOCALAPPDATA%\SentezPDKS\PGirisCikis
+
+  Başka bir konum için “Başka klasör seç…” seçeneğiyle ana EXE’nin
+  bulunduğu klasörü gösterin. Kısayolun Özellikler penceresindeki Hedef
+  satırı doğru program klasörünü bulmanıza yardımcı olur.
+• İlk deneme kopyasını kullanmaya devam edenler, günlük çalıştıkları
+  Sentez-Deneme klasörünü seçmelidir. İki Database.mdb varsa ikisi de
+  saklanır. Kurulumda yalnızca sizin seçtiğiniz dosya kullanılır.
+  Kararsızsanız kaynakta normal kullanım sırasında Kaynak İzleyicisi
+  > CPU > İlişkili Tanıtıcılar bölümünde Database.mdb aratarak Sentez
+  işleminin gerçekten açtığı yolu kontrol edin. Ardından uygulamayı kapatın.
+• Yedek hedefini aracın bulunduğu klasörün dışında seçin. Aynı USB’de
+  ayrı klasörler kullanılabilir. Yedek ekranında “Yedek hazır” ifadesini
+  görmeden belleği çıkarmayın. Eksik- ile başlayan klasörleri kullanmayın.
+
+
+02    NELER TAŞINIR?
+
+Ana kurulum
+  Sentez-Personel uygulaması, seçili Database.mdb, ARWizard2.DLL, tempdat.dat
+  ile ana dizin ve kullanıcı profilindeki .ini, .config, .tnf, .cpy, .err,
+  .rpt türündeki dosyalar. Aynı isimli farklı yardımcı dosyalarda işlem
+  durur. Alt klasörlerdeki özel raporlar, ağ veritabanları ve başka sürümler
+  kapsam dışındadır. Tüm diski kopyalayan bir yedekleme programı değildir.
+
+Terminal
+  Standart Program Files (x86) dizinindeki Terminal Bilgi Aktar V2.0.exe,
+  datEnrollDat.mdb ve test.bmp ile geçerli profilin bilinen ayarları.
+  system.ini ve system2.ini için VirtualStore kopyası önceliklidir.
+  timerecords.txt bulunursa yalnızca arşivlenir. Geçmiş hareketler
+  kendiliğinden tekrar işlenmez. Terminal bulunamazsa ana program tek
+  başına taşınabilir. Ayarlar bulunamazsa doğru kullanıcı hesabını denetleyin.
+
+Bileşenler
+  10 ana program kontrolü, 6 terminal kontrolü ve 7 yardımcı kitaplık için
+  bilinen dizinler aranır. Kullanılabilir dosyalar yedeklenir. Örnekler
+  arasında akProgressBar, MSDATLST, MSBIND, MSSTDFMT, MSADODC, MSDATGRD,
+  SBXPC, GEN_FONT, FP_CLOCK ve MSFLXGRD bulunur. DLL/OCX dosyalarını
+  rastgele sitelerden indirmeyin. Kaynak yükleyiciyi veya satıcıyı kullanın.
+  Yerel bir kaydın bulunması doğru sürümün çalışacağını garanti etmez.
+
+Dışarıda bırakılanlar
+  Access kilitleri, ilgisiz sistem DLL’leri, .reg kayıtları, kaldırıcılar,
+  eval kurulum dosyaları, Windows hizmetleri ve sürücüler aktarılmaz.
+  Lisans kodu üretilmez veya etkinleştirme değiştirilmez. Gerekirse
+  satıcıdan cihaz değişikliği için resmî aktivasyon isteyin.
+
+
+03    YENİ BİLGİSAYAR VE İZİNLER
+
+Temiz hedef kullanın. Yeni PC’de de aracı Sentez’i kullanacak hesapla
+açın. Uygulama sadece yönetici adımı için ayrı bir pencere açar. Bu
+aşamada dosyaları okuyabilecek yönetici hesabı gerekir. Ağ sürücüsü
+yerine yerel disk ya da USB kullanın. Kurulum başlamadan önce okuyucu ve
+ağ bağlantısını ayırın. Eski bilgisayarın otomatik aktarım yapmadığını
+doğrulayın.
+
+Ana program ve kullanıcıya özel veri
+  %LOCALAPPDATA%\SentezPDKS\PGirisCikis
+  Masaüstünde Sentez PDKS V1.1 kısayolu oluşturulur. Aynı adlı kısayol
+  varsa korunur. Gerekirse yeni dosya yolundan elle başlatın.
+
+Terminal uygulaması
+  %ProgramFiles(x86)%\Terminal Bilgi Aktar V2.0
+
+Terminal ayarları
+  %LOCALAPPDATA%\VirtualStore\Program Files (x86)\Terminal Bilgi Aktar V2.0
+  Sentez’i ve terminal uygulamasını günlük kullanımda yönetici olarak
+  çalıştırmayın. Farklı bir hesap veya farklı yetki profili yanlış
+  ayarların okunmasına neden olabilir.
+
+Ana programın ek bileşenleri
+  %ProgramFiles(x86)%\PDKS-Bilesenler-v3
+
+Paylaşılan bir Windows bilgisayarında terminal klasöründeki dosyaların
+okuma izinlerini kurumunuzun bilgi işlem sorumlusuyla değerlendirin.
+Özellikle datEnrollDat.mdb hassas kayıtlar içerebilir. Bu klasörleri
+çalışanlara veya yetkisiz kullanıcılara açmayın.
+
+Araç Windows sistem klasörlerine dosya kopyalamaz. Gereken ve seçilen bileşenleri
+Windows’un 32 bit regsvr32 aracıyla kaydeder. Bu işlem sistem genelini
+etkileyebilir. Kayıt için seçtiğiniz dosyalara güvenmeniz gerekir.
+Yalnızca kendi kuruluşunuzda kullandığınız, kaynağını bildiğiniz eski
+kurulumdan yedek alın. SHA-256 kopya bütünlüğünü denetler. Yedek kodu,
+dijital imza veya şifre yerine geçmez. Yeni bilgisayardaki 32 bit makine
+kaydında aynı dosya adı ve mevcut yol bulunursa kayıt atlanır.
+COMDLG32, TABCTL32 ve Fpreader ihtiyaca göre seçilebilir.
+Mevcut sistem farklı dosyalar içeriyorsa işlem durur. Kayıt başarısızsa
+diğer adımlar tamamlanabilir. Her aşamanın sonucunu ayrı kontrol edin.
+Tam geri alma yapılmaz. Kayıtlı bileşen klasörlerini sonradan taşımayın.
+
+
+04    İLK KULLANIM KONTROL LİSTESİ
+
+[ ] Son gerçek hareket, personel sayısı ve bir önceki aya ait puantaj
+    eski bilgisayarla tutarlı. Excel’e aktar ve Rapor işlevleri çalışıyor.
+[ ] Uygulamayı kapatıp tekrar açtığınızda bilgiler korunuyor. Gerekirse
+    satıcı aktivasyonu tamamlandı. Uygulama boş dosya oluşturma veya
+    sıfırlama isterse kabul etmeyin.
+[ ] Arada eski PC’ye yeni hareket geldiyse onu esas alın. Güncel yedek
+    almadan yeni sisteme geçmeyin. İki canlı veritabanı oluşturmayın.
+[ ] Eski program kapalıyken yalnızca yeni PC’nin ağını yeniden bağlayın.
+    Terminalin IP adresini ve portunu eski ayarlarla karşılaştırın.
+    Araç sabit IP, cihaz numarası veya port dayatmaz.
+[ ] Terminal Bilgi Aktar > Ayarlar > Cihaz Ayarları içinde önce Bağlan
+    Test, sonra Cihaz Tarih/Saat Oku çalışıyor. PC Saatine Ayarla, Sil
+    veya Cihaza Gönder işlemlerine bu deneme sırasında gerek yoktur.
+[ ] Veri Aktarıldıktan Sonra Silinsin kapalı. Kurumunuzun yedekleme
+    yöntemine göre Veriler Yedek Alınsın ve kayıt konumu kontrol edildi.
+[ ] Sentez içindeki Terminal Tanımlamaları program ve aktarım dosyası
+    yolları beklenen konumu gösteriyor. Eski PC’de standart dışı bir yol
+    kullanıyorsanız elle düzenleyin. Aracın kendisi MDB içeriğini değiştirmez.
+[ ] Önce bir gerçek geçişin saatini not edin. Sentez > İşlemler > Veri Aktar
+    ekranında Term. Okut ile tek okuma başlatın. Tamamlanmayı bekleyin.
+    Daha önce işlenmiş hareketleri ve tekrar eden kayıt sayısını kontrol
+    edin. Program zaten aktardıysa aynı veriyi tekrar içe almayın.
+[ ] Listele ile yeni geçiş yalnızca bir kez görünüyor. Çıkış yapılmadıysa
+    çıkış saati boş olabilir. Sadece eski satırların görünmesi yeni hareket
+    aktarımının tamamlandığını göstermez.
+
+Beklenmeyen sonuçta canlı aktarımı durdurun. Yeni PC’deki dosyaları
+saklayın. Eski sisteme dönmeden önce son aktarım ve cihazdaki kayıtların
+durumunu kontrol edin. İki taraftaki verileri gelişigüzel birleştirmeyin.
+
+
+05    SORUN GİDERME
+
+Access kilidi          Programdan tüm oturumlarda normal çıkın. Kilitleri
+                       elle silmeyin. İşlemi temiz bir oturumda yineleyin.
+Eksik ayar             Doğru Windows profilinde olduğunuzu doğrulayın.
+339 veya OCX hatası    Kurulumu denetle ile listeyi inceleyin. Aynı V3
+                       yedeğiyle Kaydı yinele seçeneği yalnızca kurulu ve
+                       henüz kayıtlı görünmeyen bileşenleri dener.
+Farklı mevcut dosya    Otomatik üzerine yazma yapılmaz. Önce mevcut PC’yi
+                       ayrıca yedekleyin. Temiz hedef kullanın.
+Yönetici iptali        Ana veritabanı kurulmaz. Aynı yedek ve aynı hedefle
+                       yeniden deneyin. Tamamlanmamış klasörleri açmayın.
+Kurumsal engel         Yardımcı araç dijital imzalı değildir. Windows
+                       veya kurum politikası engelliyorsa korumaları
+                       kapatmayın. Yetkili BT ekibi kaynak kodunu inceleyip
+                       kendi onaylı ortamında derleyerek imzalayabilir.
+Eski V2 yedekleri      Tasima.snt dosyası içermez. Çalışan V2 kurulumu
+                       üzerinden bu araçla yeni V3 yedeği alın.
+Özel rapor bileşeni    Rapor tasarımı, ActiveReports kurulumu veya harici
+                       sürücü gerekiyorsa lisanslı kaynak yükleyiciyi kullanın.
+
+06    KAYNAK KODU VE TESTLER
+
+Güvenilir bir kaynaktan aldığınız kodu derleyin. Çıktıları, kişisel
+ayarları, kurulu uygulamayı ve yedekleri kaynak deposuna eklemeyin.
+Yalnızca yetkili olduğunuz kurulumları taşıyın.
+
+İlk test derlenen EXE’yi yükler. Diğer 33 kontrol kaynak koduyla
+oluşturulan test programında geçici dosyalarla çalışır. Fiziksel terminal
+ve üretici bileşenleri ayrıca denenmelidir. Dokümantasyon için README.md
+ve docs/TEST.md dosyalarına bakın. Bu kaynak arşivinde derlenmiş
+uygulama bulunmaz.
