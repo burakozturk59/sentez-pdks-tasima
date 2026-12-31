@@ -1,0 +1,19 @@
+name: Windows derleme ve dosya testleri
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-2022
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: .NET Framework ile derle ve test et
+        shell: cmd
+        run: call Derle-ve-Test-Et.cmd --ci
